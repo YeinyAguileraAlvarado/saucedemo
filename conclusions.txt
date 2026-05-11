@@ -1,0 +1,8 @@
+CONCLUSIONES
+
+- Se automatizó exitosamente el flujo E2E de compra en SauceDemo.
+- Se implementó Serenity BDD con patrón Screenplay.
+- La arquitectura utilizada mejora la mantenibilidad y reutilización.
+- Se utilizaron waits explícitos para mayor estabilidad.
+- Se validó correctamente el mensaje final de compra exitosa.
+- El framework puede escalar para automatizar más funcionalidades.

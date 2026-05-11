@@ -341,6 +341,7 @@ THANK YOU FOR YOUR ORDER
 
 ============================================================
 11. AUTOR
+Ing. Yeiny Aguilera
 ============================================================
 
 Proyecto desarrollado como ejercicio técnico de automatización QA.
